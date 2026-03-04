@@ -1,0 +1,11 @@
+﻿.vs/
+build/
+*.user
+*.VC.db
+*.opendb
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.log
+*.exe
